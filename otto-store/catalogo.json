@@ -34,16 +34,17 @@
    "descrizione": "Tieni premuto il tasto laterale e parla: Willy risponde sull'Officina, segna le note e gestisce i lavori. Dopo averlo installato va collegato una volta: apri Willy nel browser, Impostazioni, «Willy al posto di Google», «Collega l'app».",
    "dati": "Le note e i discorsi restano nel tuo server privato, gli stessi di prima.",
    "novita": [
+    "Risponde a «Ehi Willy» a schermo acceso: si accende nelle impostazioni di Willy.",
     "Fa tutto quello che fa il sito.",
     "Il tasto Indietro chiude il riquadro aperto.",
     "Riaprendolo ritrovi l'ultimo discorso."
    ],
    "foto": [],
-   "versione": "0.2.1",
-   "codice": 3,
-   "dim": 49683,
-   "sha256": "9b7d5c902c2a8563d8ee709804736746b88c7d8dc25af959b02609b5789c9ab2",
-   "apk": "apk/willy-3.apk",
+   "versione": "0.3.0",
+   "codice": 4,
+   "dim": 10949485,
+   "sha256": "346344382ab8fdfe64a9b8d74c2508d2a6d1295b7b794b24bb9912a1219102f9",
+   "apk": "apk/willy-4.apk",
    "data": "2026-12-29"
   },
   {
