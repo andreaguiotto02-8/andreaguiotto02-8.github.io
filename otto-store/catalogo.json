@@ -1,0 +1,165 @@
+{
+ "formato": 1,
+ "vetrina": "f1-pitwall",
+ "app": [
+  {
+   "id": "otto-store",
+   "nome": "Otto Store",
+   "pacchetto": "it.otto.store",
+   "gruppo": "Officina",
+   "colore": "#ff5a1f",
+   "breve": "Il negozio delle tue app",
+   "novita": [
+    "Tutte le app dell'Officina in un posto solo.",
+    "«Aggiorna tutte», oppure ci pensa lo store da solo.",
+    "Prima di installare controlla che l'app sia davvero nostra."
+   ],
+   "icona": "icone/otto-store-1.png",
+   "foto": [],
+   "versione": "1.0.0",
+   "codice": 1,
+   "dim": 62298,
+   "sha256": "8f701b003f4abb290160e442fa041f2972f83948c2f6409ed510f2bdf08c9c64",
+   "apk": "apk/otto-store-1.apk",
+   "data": "2026-12-29"
+  },
+  {
+   "id": "willy",
+   "nome": "Willy voce",
+   "pacchetto": "it.otto.willytel",
+   "gruppo": "Officina",
+   "colore": "#1583c9",
+   "icona": "icone/assistente-1.png",
+   "breve": "Il tuo assistente, dal tasto laterale",
+   "descrizione": "Tieni premuto il tasto laterale e parla: Willy risponde sull'Officina, segna le note e gestisce i lavori. Dopo averlo installato va collegato una volta: apri Willy nel browser, Impostazioni, «Willy al posto di Google», «Collega l'app».",
+   "dati": "Le note e i discorsi restano nel tuo server privato, gli stessi di prima.",
+   "novita": [
+    "Fa tutto quello che fa il sito.",
+    "Il tasto Indietro chiude il riquadro aperto.",
+    "Riaprendolo ritrovi l'ultimo discorso."
+   ],
+   "foto": [],
+   "versione": "0.2.1",
+   "codice": 3,
+   "dim": 49683,
+   "sha256": "9b7d5c902c2a8563d8ee709804736746b88c7d8dc25af959b02609b5789c9ab2",
+   "apk": "apk/willy-3.apk",
+   "data": "2026-12-29"
+  },
+  {
+   "id": "f1-pitwall",
+   "nome": "F1 Pitwall",
+   "pacchetto": "it.otto.pitwall",
+   "gruppo": "Motori",
+   "colore": "#d42a2a",
+   "breve": "Gare e telemetria, come al muretto",
+   "descrizione": "Rivedi le sessioni già finite con i dati veri: tempi, soste, distacchi. In Telemetria confronti due giri e capisci dove si guadagna.",
+   "dati": "È lo stesso Pitwall di prima: preferenze e sessioni salvate restano dove sono. Tieni installato Chrome e non cancellarne i dati.",
+   "novita": [
+    "Prima versione come app vera.",
+    "Le schermate si aggiornano da sole quando la apri."
+   ],
+   "icona": "icone/f1-pitwall-1.png",
+   "foto": [
+    "foto/f1-pitwall-1.webp",
+    "foto/f1-pitwall-2.webp"
+   ],
+   "versione": "1.0.0",
+   "codice": 1,
+   "dim": 33310,
+   "sha256": "7f311087a5bf1a6d25912380a3419ce4d9569525b6d6decdf245db3c06d9a708",
+   "apk": "apk/f1-pitwall-1.apk",
+   "data": "2026-12-29"
+  },
+  {
+   "id": "watchlist",
+   "nome": "Watchlist",
+   "pacchetto": "it.otto.watchlist",
+   "gruppo": "Tempo libero",
+   "colore": "#ff5a1f",
+   "breve": "Film e serie da vedere e già visti",
+   "icona": "icone/watchlist-1.png",
+   "foto": []
+  },
+  {
+   "id": "camera-perfetta",
+   "nome": "Camera Perfetta",
+   "pacchetto": "it.otto.camera",
+   "gruppo": "Ogni giorno",
+   "colore": "#1f8f57",
+   "breve": "Dove sta ogni cosa nella tua camera",
+   "icona": "icone/camera-perfetta-1.png",
+   "foto": []
+  },
+  {
+   "id": "sintonia",
+   "nome": "Sintonia",
+   "pacchetto": "it.otto.sintonia",
+   "gruppo": "Tempo libero",
+   "colore": "#e2386f",
+   "icona": "icone/spotify-mood-1.png",
+   "breve": "Playlist per come ti senti",
+   "foto": []
+  },
+  {
+   "id": "ottoshots",
+   "nome": "Ottoshots",
+   "pacchetto": "it.otto.shots",
+   "gruppo": "Officina",
+   "colore": "#4a78e0",
+   "icona": "icone/Ottoshots-1.png",
+   "breve": "Domande e stato del sistema foto",
+   "foto": []
+  },
+  {
+   "id": "motorhub",
+   "nome": "MotorHub",
+   "pacchetto": "it.otto.motorhub",
+   "gruppo": "Ogni giorno",
+   "colore": "#e06a10",
+   "breve": "Orari, buste paga e procedure",
+   "icona": "icone/motorhub-1.png",
+   "foto": []
+  },
+  {
+   "id": "simapex",
+   "nome": "Simapex",
+   "pacchetto": "it.otto.simapex",
+   "gruppo": "Motori",
+   "colore": "#c42222",
+   "breve": "Il tuo ingegnere di pista",
+   "icona": "icone/simapex-1.png",
+   "foto": []
+  },
+  {
+   "id": "soldi",
+   "nome": "Soldi",
+   "pacchetto": "it.otto.soldi",
+   "gruppo": "Ogni giorno",
+   "colore": "#ff5a1f",
+   "breve": "Spese, budget e investimenti",
+   "icona": "icone/soldi-1.png",
+   "foto": []
+  },
+  {
+   "id": "centrale",
+   "nome": "Centrale",
+   "pacchetto": "it.otto.centrale",
+   "gruppo": "Officina",
+   "colore": "#3f63d6",
+   "breve": "Il pannello di tutta l'Officina",
+   "icona": "icone/centrale-1.png",
+   "foto": []
+  },
+  {
+   "id": "koalendario",
+   "nome": "Koalendario",
+   "pacchetto": "it.otto.koalendario",
+   "gruppo": "Ogni giorno",
+   "colore": "#d9574a",
+   "breve": "L'agenda per arrivare pronti agli esami",
+   "icona": "icone/koalendario-1.png",
+   "foto": []
+  }
+ ]
+}

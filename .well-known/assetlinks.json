@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "it.otto.pitwall",
+   "sha256_cert_fingerprints": [
+    "29:59:D2:DB:AB:AF:4A:18:47:66:AA:F3:3F:C0:6B:73:E7:4A:B6:B8:D1:A0:C2:79:6B:D7:60:81:BB:71:BD:AA"
+   ]
+  }
+ }
+]
