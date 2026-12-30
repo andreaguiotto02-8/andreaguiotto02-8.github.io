@@ -58,6 +58,7 @@
    "descrizione": "Rivedi le sessioni già finite con i dati veri: tempi, soste, distacchi. In Telemetria confronti due giri e capisci dove si guadagna.",
    "dati": "È lo stesso Pitwall di prima: preferenze e sessioni salvate restano dove sono. Tieni installato Chrome e non cancellarne i dati.",
    "novita": [
+    "I collegamenti a Pitwall aprono direttamente l'app.",
     "Prima versione come app vera.",
     "Le schermate si aggiornano da sole quando la apri."
    ],
@@ -66,12 +67,12 @@
     "foto/f1-pitwall-1.webp",
     "foto/f1-pitwall-2.webp"
    ],
-   "versione": "1.0.0",
-   "codice": 1,
-   "dim": 33310,
-   "sha256": "7f311087a5bf1a6d25912380a3419ce4d9569525b6d6decdf245db3c06d9a708",
-   "apk": "apk/f1-pitwall-1.apk",
-   "data": "2026-12-29"
+   "versione": "1.0.1",
+   "codice": 2,
+   "dim": 41572,
+   "sha256": "f0a54904f7c7ee9758811e7f672f29acff2f3cbc386c1056996befce350f0e6e",
+   "apk": "apk/f1-pitwall-2.apk",
+   "data": "2026-12-30"
   },
   {
    "id": "watchlist",
@@ -80,8 +81,23 @@
    "gruppo": "Tempo libero",
    "colore": "#ff5a1f",
    "breve": "Film e serie da vedere e già visti",
+   "descrizione": "Tieni il conto di film e serie da vedere, in corso e già visti, con le puntate nuove e i consigli per te.",
+   "dati": "È la stessa app di prima: i tuoi dati restano dove sono. Tieni installato Chrome e non cancellarne i dati.",
+   "novita": [
+    "Prima versione come app vera.",
+    "Stesse funzioni e stessi dati di prima.",
+    "Le schermate si aggiornano da sole quando la apri."
+   ],
    "icona": "icone/watchlist-1.png",
-   "foto": []
+   "foto": [
+    "foto/watchlist-1.webp"
+   ],
+   "versione": "1.0.0",
+   "codice": 1,
+   "dim": 41572,
+   "sha256": "791a7c166d12df14a965de4122a02ca10d16acdd3282d4a8e38162316868ce17",
+   "apk": "apk/watchlist-1.apk",
+   "data": "2026-12-30"
   },
   {
    "id": "camera-perfetta",
@@ -90,8 +106,23 @@
    "gruppo": "Ogni giorno",
    "colore": "#1f8f57",
    "breve": "Dove sta ogni cosa nella tua camera",
+   "descrizione": "Cerchi un oggetto e ti dice dove sta. Aggiungi le cose con una foto o a voce, tieni il guardaroba e riordini un passo alla volta.",
+   "dati": "È la stessa app di prima: i tuoi dati restano dove sono. Tieni installato Chrome e non cancellarne i dati.",
+   "novita": [
+    "Prima versione come app vera.",
+    "Stesse funzioni e stessi dati di prima.",
+    "Le schermate si aggiornano da sole quando la apri."
+   ],
    "icona": "icone/camera-perfetta-1.png",
-   "foto": []
+   "foto": [
+    "foto/camera-perfetta-1.webp"
+   ],
+   "versione": "1.0.0",
+   "codice": 1,
+   "dim": 45668,
+   "sha256": "b169c8833f02c2fff7375eed5dd4452043c8e86d9730d2072294deb37c2c5f97",
+   "apk": "apk/camera-perfetta-1.apk",
+   "data": "2026-12-30"
   },
   {
    "id": "sintonia",
@@ -101,7 +132,22 @@
    "colore": "#e2386f",
    "icona": "icone/spotify-mood-1.png",
    "breve": "Playlist per come ti senti",
-   "foto": []
+   "descrizione": "Scegli come ti senti e crea una playlist sui tuoi ascolti di Spotify.",
+   "dati": "È la stessa app di prima: i tuoi dati restano dove sono. Tieni installato Chrome e non cancellarne i dati.",
+   "novita": [
+    "Prima versione come app vera.",
+    "Stesse funzioni e stessi dati di prima.",
+    "Le schermate si aggiornano da sole quando la apri."
+   ],
+   "foto": [
+    "foto/sintonia-1.webp"
+   ],
+   "versione": "1.0.0",
+   "codice": 1,
+   "dim": 57956,
+   "sha256": "e55d37b4e1e5ff7feb911a3f597c595cfe909049b4f1bf8a3d1d25c28686d538",
+   "apk": "apk/sintonia-1.apk",
+   "data": "2026-12-30"
   },
   {
    "id": "ottoshots",
