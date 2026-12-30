@@ -10,18 +10,19 @@
    "colore": "#ff5a1f",
    "breve": "Il negozio delle tue app",
    "novita": [
+    "Icona nuova: un 8 sul sacchetto.",
     "Tutte le app dell'Officina in un posto solo.",
     "«Aggiorna tutte», oppure ci pensa lo store da solo.",
     "Prima di installare controlla che l'app sia davvero nostra."
    ],
-   "icona": "icone/otto-store-1.png",
+   "icona": "icone/otto-store-2.png",
    "foto": [],
-   "versione": "1.0.1",
-   "codice": 2,
-   "dim": 62298,
-   "sha256": "13812e16d918e6f0698941a29c0934ef46cb90148153f2548618cd71180e1c06",
-   "apk": "apk/otto-store-2.apk",
-   "data": "2026-12-29"
+   "versione": "1.0.2",
+   "codice": 3,
+   "dim": 66394,
+   "sha256": "b3e59fdf64288b2708b8fcfbfbdd82adcca0e2deb8d271314771fd8d3c2cd6d5",
+   "apk": "apk/otto-store-3.apk",
+   "data": "2026-12-30"
   },
   {
    "id": "willy",
